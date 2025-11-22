@@ -1,0 +1,13 @@
+{
+  "features": [
+    "Mileage(km)",
+    "Year",
+    "Horsepower",
+    "EngineSize(L)"
+  ],
+  "label_map": {
+    "1": "Budget",
+    "0": "Mid-range",
+    "2": "Luxury"
+  }
+}
